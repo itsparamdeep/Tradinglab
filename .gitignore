@@ -1,0 +1,14 @@
+
+# Megatron: databases, secrets, caches
+*.db
+*.db-journal
+.env
+__pycache__/
+*.pyc
+.venv/
+
+# one-off diagnostic scripts and generated output
+megatron_check_*.py
+megatron_wrds_*.py
+megatron_ibes_inspect.py
+Roger Watcher Work Output.xlsx
